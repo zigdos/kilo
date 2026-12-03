@@ -1,0 +1,14 @@
+.{
+    .name = .kilo,
+    .version = "0.8.0",
+    .fingerprint = 0x9e2007d39529550d,
+    .minimum_zig_version = "0.14.0",
+    .dependencies = .{},
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "LICENSE.txt",
+        "README.md",
+    },
+}
